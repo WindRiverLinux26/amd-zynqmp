@@ -22,6 +22,7 @@ This BSP supports the following boards:
 =================
 
   - 2026/10 (LINUXPG-2929): Update BSP support for ZYNQMP ZCU102 based on xilinx-sdk-2026.1
+  - 2026/12 (LINUXPG-2930): Wind River Linux LTS26 RCPL2: Update BSP support for ZYNQMP ZCU102 based on AMD 2026.2
 
 
 3. BSP Features

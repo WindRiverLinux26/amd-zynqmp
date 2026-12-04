@@ -463,7 +463,7 @@ enabled.
 6.8 PCIe
 --------
 
-Only some limited PCIe devices were supported based on the SDK v2025.2 and
+Only some limited PCIe devices were supported based on AMD 2026.2 and
 the following link:
 
   https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842417/Linux+ZynqMP+PS-PCIe+Root+Port+Driver
@@ -597,8 +597,8 @@ Use the following commands to build BOOT.BIN for the ZCU102 board:
 
 	(build-host)$ git clone https://github.com/Xilinx/soc-prebuilt-firmware.git
 	(build-host)$ cd soc-prebuilt-firmware
-	(build-host)$ git checkout xlnx_rel_v2025.2
-	(build-host)$ make bootgen_version=xlnx_rel_v2025.2 board=zcu102-zynqmp arch=zynqmp
+	(build-host)$ git checkout xlnx_rel_v2026.2
+	(build-host)$ make bootgen_version=xlnx_rel_v2026.2 board=zcu102-zynqmp arch=zynqmp
 	(build-host)$ ls zcu102-zynqmp/BOOT.BIN
 
 The generated BOOT.BIN can be installed to either SD Card or QSPI. You can
@@ -775,7 +775,7 @@ system device tree, create Yocto machine configurations and isolate the
 Linux device tree from the broader system device tree.
 
 For a more detailed description of gen-machineconf, refer to
-	https://github.com/Xilinx/gen-machine-conf/blob/xlnx_rel_v2025.2/README.md
+	https://github.com/Xilinx/gen-machine-conf/blob/xlnx_rel_v2026.2/README.md
 
 The gen-machineconf decides how to handle the bitstream file and the PL
 dtsi file when generating BOOT.BIN.
@@ -841,7 +841,7 @@ The <workflow_machine_name> can be any string. For example, the name
 names.
 
 For a more detailed description of gen-machineconf in meta-xilinx, see
-	https://github.com/Xilinx/meta-xilinx/blob/rel-v2025.2/meta-xilinx-standalone-sdt/README.sdt.bsp.md
+	https://github.com/Xilinx/meta-xilinx/blob/rel-v2026.2/meta-xilinx-standalone-sdt/README.sdt.bsp.md
 
 Note: The following names can NOT be used as <workflow_machine_name>
 because they have been occupied by the machine conf files in the layer
@@ -917,7 +917,7 @@ to rootfs along with PL firmwares (including Bitstream or PDI).
 The recipe "zynqmp-fw-demo" in the amd-zynqmp BSP layer is designed to
 generate the dtbo file in WRLinux by utilizing the bbclass "dfx_user_dts".
 For a more detailed description of "dfx_user_dts", please see
-	https://github.com/Xilinx/meta-xilinx/blob/rel-v2025.2/docs/README.dfx.user.dts.md
+	https://github.com/Xilinx/meta-xilinx/blob/rel-v2026.2/docs/README.dfx.user.dts.md
 
 After running the steps in the section "7.1.4 SDT Flow", execute the
 following commands:
